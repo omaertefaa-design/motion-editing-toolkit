@@ -1,18 +1,9 @@
 # After Effects Resources
 
-A collection of useful tools and resources for Adobe After Effects.
-
 ## Categories
-
-- Scripts
-- Expressions
-- Plugins
-- Extensions
-- Animation Presets
-- Templates
-- Motion Graphics Tools
-- Tutorials
-
-## Purpose
-
-To improve motion design workflows and productivity.
+- Scripts: https://aescripts.com/ (automation and workflow speed)
+- Expressions: https://www.motionscript.com/ (motion, timing, and property linking)
+- Plugins & Extensions: https://aescripts.com/ and https://www.toolfarm.com/
+- Animation Presets & Templates: https://elements.envato.com/
+- Motion Graphics Tools & Tutorials: https://www.schoolofmotion.com/ and https://ukramedia.com/
+-
