@@ -1,11 +1,9 @@
-# AI Tools for Creators
+# AI Tools
 
-## Categories
-- AI Video Generation
-- AI Image Generation
-- AI Video Editing
-- AI Voice Generation
-- AI Audio Tools
-- AI Upscaling
-- AI Background Removal
-- AI Agents
+## Video & Scene Generation
+- Kling AI: https://klingai.com/
+- Freepik AI & Assets: https://www.freepik.com/
+
+## Voice & Audio Generation
+- ElevenLabs: https://elevenlabs.io/
+-
