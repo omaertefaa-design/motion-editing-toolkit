@@ -1,11 +1,8 @@
 # Learning Resources
 
-## Categories
-- Motion Design Courses
-- Video Editing Tutorials
-- After Effects Tutorials
-- Premiere Pro Tutorials
-- AI Learning
-- Design Inspiration
-- YouTube Channels
-- Industry News
+## Structured Courses & Channels
+- School of Motion: https://www.schoolofmotion.com/
+- Ben Marriott (YouTube): https://www.youtube.com/@BenMarriott
+- Jake In Motion (YouTube): https://www.youtube.com/@JakeInMotion
+- Claude & GitHub Documentation: https://docs.anthropic.com/ and https://docs.github.com/
+-
